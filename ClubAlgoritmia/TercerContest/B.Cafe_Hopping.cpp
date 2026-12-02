@@ -7,12 +7,12 @@ int main()
   int t;
   cin >> t;
 
-  vector<int> cafes(n);
+  /*vector<int> cafes(n);
   for(int i = 0; i < n; i++)
   {
     cin >> cafes[i];
   }
-
+*/
   
 
 
